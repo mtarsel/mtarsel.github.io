@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mick Tarsel · CI Infrastructure</title>
+  <meta name="description" content="Mick Tarsel builds and runs CI infrastructure for open source at scale. Staff IT Engineer at The Linux Foundation, working on PyTorch CI/CD.">
+  <link rel="canonical" href="https://mtarsel.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Mick Tarsel · CI Infrastructure">
+  <meta property="og:description" content="I build and run CI infrastructure for open source at scale. Staff IT Engineer at The Linux Foundation, working on PyTorch CI/CD.">
+  <meta property="og:url" content="https://mtarsel.github.io/">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mick Tarsel</h1>
+    <p class="lede">I build and run CI infrastructure for open source at scale.</p>
+    <p>Staff IT Engineer at The Linux Foundation, working on PyTorch's CI/CD.
+      Previously I led the IBM team that brought hosted GitHub Actions runners
+      to IBM Power and IBM&nbsp;Z.</p>
+    <ul class="inline">
+      <li><a href="https://github.com/mtarsel">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/mick-tarsel/">LinkedIn</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section aria-labelledby="work">
+      <h2 id="work">Selected work</h2>
+
+      <article>
+        <h3>PyTorch CI infrastructure</h3>
+        <p class="meta">The Linux Foundation · Sep 2026–present</p>
+        <p>I help run the self-hosted GitHub Actions runner fleet behind
+          PyTorch's CI. It runs on Kubernetes: Actions Runner Controller on
+          AWS EKS, with Karpenter scaling nodes up and down to match CI demand.
+          I'm a point of contact for the CI pipelines in
+          <code>pytorch/ci-infra</code> and a member of the PyTorch Foundation
+          CI Working Group.</p>
+        <ul class="inline">
+          <li><a href="https://github.com/pytorch/ci-infra">pytorch/ci-infra</a></li>
+          <li><a href="https://github.com/pytorch-fdn/tac/tree/main/working-groups/ci-wg">CI Working Group</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>GitHub Actions for IBM&nbsp;Power &amp; IBM&nbsp;Z</h3>
+        <p class="meta">IBM · 2024–2026</p>
+        <p>Managed a team of eight engineers building a hosted GitHub Actions
+          runner service that gives open source projects native CI on ppc64le
+          and s390x. Set technical direction and triage, owned a $450k/yr cloud
+          budget and security compliance, and worked with maintainers to
+          onboard their projects. The team also built the runner images and the
+          CPython builds those runners use.</p>
+        <ul class="inline">
+          <li><a href="https://github.com/IBM/actionspz">IBM/actionspz</a></li>
+          <li><a href="https://github.com/IBM/action-runner-image-pz">Runner image builder</a></li>
+          <li><a href="https://github.com/IBM/python-versions-pz">CPython for Power &amp; Z</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Kubernetes &amp; OpenShift on IBM&nbsp;Power</h3>
+        <p class="meta">IBM &amp; Red Hat · 2019–2024</p>
+        <p>Led IBM's squads for Red Hat OpenShift on IBM Power, first on
+          cluster networking and then on developer tooling. Added
+          multi-architecture support to the single-node OpenShift cluster
+          scripts behind CodeReady Containers, giving teams a small, fast
+          cluster for testing features, and brought the kubernetes-nmstate
+          operator to ppc64le and s390x.</p>
+        <ul class="inline">
+          <li><a href="https://www.redhat.com/en/blog/how-to-create-a-single-node-cluster-for-openshift-4-on-power-and-z">Single-node OpenShift on Power &amp; Z</a></li>
+          <li><a href="https://github.com/crc-org/snc/pull/209">crc-org/snc</a></li>
+          <li><a href="https://github.com/openshift/kubernetes-nmstate/pull/237">kubernetes-nmstate</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Open source on ppc64le</h3>
+        <p class="meta">IBM · 2018–2026</p>
+        <p>Brought Alpine Linux, Bazel, OpenTofu, Terraform and Calico to
+          ppc64le, working with each project's maintainers on hardware and CI
+          needs. Ran IBM's partnership with the Oregon State University Open
+          Source Lab, which hosts public mirrors on IBM hardware.</p>
+        <ul class="inline">
+          <li><a href="https://alpinelinux.org/posts/Alpine-3.8.0-released.html">Alpine 3.8 release</a></li>
+          <li><a href="https://osuosl.org/">OSUOSL</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <ol class="roles">
+        <li>
+          <span class="role">Staff IT Engineer, PyTorch CI/CD <span class="org">The Linux Foundation</span></span>
+          <span class="dates">Sep 2026–present</span>
+        </li>
+        <li>
+          <span class="role">Engineering Manager, GitHub Actions on IBM Power <span class="org">IBM</span></span>
+          <span class="dates">2024–2026</span>
+        </li>
+        <li>
+          <span class="role">Senior Open Source Developer &amp; OSUOSL Liaison <span class="org">IBM</span></span>
+          <span class="dates">2019–2026</span>
+        </li>
+        <li>
+          <span class="role">Squad Lead, Red Hat OpenShift Developer Tools &amp; Networking <span class="org">IBM &amp; Red Hat</span></span>
+          <span class="dates">2019–2024</span>
+        </li>
+        <li>
+          <span class="role">Senior Linux Cloud Engineer, Networking <span class="org">IBM</span></span>
+          <span class="dates">2015–2019</span>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="toolbox">
+      <h2 id="toolbox">Toolbox</h2>
+      <p>GitHub Actions · Kubernetes &amp; ARC · AWS (EKS, Karpenter) ·
+        Terraform &amp; OpenTofu · OpenShift · Linux networking · Go · Python · Bash</p>
+    </section>
+
+    <section aria-labelledby="also">
+      <h2 id="also">Also</h2>
+      <ul class="plain">
+        <li>Linux kernel contributor: ibmvnic driver
+          (<a href="https://lwn.net/Articles/742247/">LWN</a>,
+          <a href="https://patchwork.ozlabs.org/patch/819745/">patch</a>)</li>
+        <li>Co-author, IBM Redbook
+          <a href="https://www.redbooks.ibm.com/abstracts/sg248582.html"><cite>Modernization Techniques for IBM Power</cite></a> (2025)</li>
+        <li>Speaker, Open Networking Summit 2016:
+          <a href="https://github.com/mtarsel/ONS2016-OVS-TracePoints">kernel tracepoints in Open vSwitch</a></li>
+        <li>Co-author, <a href="https://doi.org/10.1093/icesjms/fsz068">ICES Journal of Marine Science</a>,
+          with WWF and the University of Queensland</li>
+        <li>Guest computer science instructor, Seaside High School
+          (<a href="https://github.com/mtarsel/bash-for-highschool">Bash lessons</a>)</li>
+        <li>B.S. Computer Science, Clarkson University</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <ul class="inline">
+      <li><a href="https://github.com/mtarsel">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/mick-tarsel/">LinkedIn</a></li>
+      <li>© 2026 Mick Tarsel</li>
+    </ul>
+  </footer>
+</body>
+</html>
